@@ -144,8 +144,8 @@ nefispec/
 │   ├── connectors/
 │   │   ├── saniagro/
 │   │   │   ├── __init__.py
-│   │   │   └── automation.py    # RPA Saniagro
-│   │   └── rodopar/
+│   │   │   └── automation.py    # RPA cliente
+│   │   └── cli01/
 │   │       ├── __init__.py
 │   │       └── views.py         # SQL Rodopar
 │   ├── dashboard/
