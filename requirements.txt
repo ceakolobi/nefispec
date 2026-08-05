@@ -1,0 +1,9 @@
+﻿playwright==1.45.0
+pydantic==2.6.4
+neo4j==5.17.0
+streamlit==1.31.1
+loguru==0.7.2
+python-dotenv==1.0.0
+sqlalchemy==2.0.25
+requests==2.31.0
+pandas==2.1.4
